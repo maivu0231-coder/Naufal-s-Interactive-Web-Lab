@@ -1,0 +1,2 @@
+# Dự án là website tĩnh HTML/CSS/JavaScript, không có package Python cần cài.
+# Python chỉ được dùng tùy chọn để chạy máy chủ cục bộ: python -m http.server 8000

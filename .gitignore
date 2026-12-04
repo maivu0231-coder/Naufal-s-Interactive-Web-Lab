@@ -1,0 +1,22 @@
+# Hệ điều hành
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Trình soạn thảo
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python cache/virtual environment (nếu dùng máy chủ Python cục bộ)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Nhật ký và file môi trường cục bộ
+*.log
+.env
+.env.*
+!.env.example
