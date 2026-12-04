@@ -20,7 +20,7 @@ Bộ sưu tập các trang web mini tương tác, được xây dựng bằng HT
 Không cần cài đặt hoặc build. Vì `camera.html`, `naruto.html` và `tngn.html` sử dụng camera, hãy mở dự án qua máy chủ web cục bộ thay vì mở trực tiếp bằng `file://`:
 
 ```bash
-python -m http.server 8000
+py -m http.server 8000 --bind 127.0.0.1
 ```
 
 Sau đó truy cập [http://localhost:8000](http://localhost:8000) và chọn project từ trang chủ. Có thể mở trực tiếp từng file HTML khác trong trình duyệt.
